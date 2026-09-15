@@ -10,7 +10,7 @@ Instead of checking stores one by one, TryKaro brings products together, compare
 
 ## ✨ What is TryKaro?
 
-TryKaro searches across **100+ online stores**, collects available products and deals, and organizes them so you can quickly discover attractive offers.
+TryKaro searches across **40+ online stores**, collects available products and deals, and organizes them so you can quickly discover attractive offers.
 
 The goal is simple:
 
