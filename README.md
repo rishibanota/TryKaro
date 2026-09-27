@@ -2,7 +2,7 @@
 
 **Discover better deals. Compare smarter. Shop for less.**
 
-[🌐 Visit TryKaro](https://trykaro.pages.dev/)
+[🌐 Visit TryKaro](https://trykaro.pages.dev/) • [📱 Download Android App](https://github.com/rishibanota/TryKaro/releases/latest)
 
 TryKaro is a deal-discovery platform built to help you find some of the **best discounted products across the web** without having to browse dozens of stores yourself.
 
@@ -40,6 +40,14 @@ TryKaro is built around discovering products that stand out rather than simply s
 **Live Website:**
 👉 https://trykaro.pages.dev/
 
+## 📱 Download App (Android)
+
+Experience TryKaro on Android with the official APK:
+
+- 🚀 **Latest Release:** [v1](https://github.com/rishibanota/TryKaro/releases/tag/v1)
+- 📦 **Direct APK Download:** [TryKaro.apk (v1)](https://github.com/rishibanota/TryKaro/releases/download/v1/TryKaro.apk)
+- 📋 **All Releases:** [GitHub Releases](https://github.com/rishibanota/TryKaro/releases)
+
 ## 🚀 How It Works
 
 **1. Discover**
@@ -66,7 +74,8 @@ TryKaro aims to make that process much simpler.
 
 TryKaro is a showcase project focused on making online deal discovery faster, simpler, and more convenient.
 
-🌐 **Website:** https://trykaro.pages.dev/
+🌐 **Website:** https://trykaro.pages.dev/  
+📱 **Android App:** [Download APK](https://github.com/rishibanota/TryKaro/releases/latest)
 
 ---
 
