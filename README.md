@@ -4,6 +4,16 @@
 
 [🌐 Visit TryKaro](https://trykaro.pages.dev/) • [📱 Download Android App](https://github.com/rishibanota/TryKaro/releases/latest)
 
+## 👀 See TryKaro in action
+
+![TryKaro deals homepage — real product screenshot](assets/social-preview.jpg)
+
+The short tour below starts with a search for shoes, then shows the matching product cards and prices:
+
+![TryKaro search and price-filter demo](assets/trykaro-demo.gif)
+
+More real screenshots: [Home and deals](assets/screenshots/01-home-deals.jpg) · [Search and filters](assets/screenshots/02-search-results.jpg) · [Product cards and prices](assets/screenshots/02b-search-product-cards.jpg) · [Deal details](assets/screenshots/03-deal-detail.jpg) · [Find Cheaper](assets/screenshots/04-find-cheaper.jpg)
+
 TryKaro is a deal-discovery platform built to help you find some of the **best discounted products across the web** without having to browse dozens of stores yourself.
 
 Instead of checking stores one by one, TryKaro brings products together, compares them using multiple factors, and highlights the deals that are actually worth looking at.
